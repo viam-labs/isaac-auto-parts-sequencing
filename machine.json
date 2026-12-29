@@ -1,0 +1,1349 @@
+{
+ "modules": [
+  {
+   "type": "registry",
+   "name": "isaac-sim",
+   "module_id": "viam-labs:isaac-sim",
+   "version": "0.0.8",
+   "first_run_timeout": "2h0m0s"
+  },
+  {
+   "type": "registry",
+   "name": "YOUR_MODULE",
+   "module_id": "YOUR_NAMESPACE:YOUR_MODULE",
+   "version": "latest"
+  }
+ ],
+ "packages": [
+  {
+   "name": "auto-parts-sequencing-scene",
+   "package": "YOUR_ORG_ID/auto-parts-sequencing-scene",
+   "type": "archive",
+   "version": "YOUR_VERSION"
+  }
+ ],
+ "components": [
+  {
+   "name": "sim-world",
+   "api": "rdk:component:generic",
+   "model": "viam-labs:isaac-sim:world",
+   "attributes": {
+    "headless": true,
+    "livestream": false,
+    "world_state_store": "",
+    "camera_idle_sec": 0.5,
+    "real_time": true,
+    "physics_dt": 0.008333333333333333,
+    "rendering_dt": 0.06666666666666667,
+    "usd_stage": "${packages.archive.auto-parts-sequencing-scene}/stage.usdc",
+    "props": [
+     {
+      "name": "trim_00",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_00.usdc",
+      "position": [
+       -3.10434,
+       1.52517,
+       0.22002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_01",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_01.usdc",
+      "position": [
+       -4.04434,
+       1.52517,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_02",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_02.usdc",
+      "position": [
+       -3.10434,
+       1.52517,
+       0.68502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_03",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_03.usdc",
+      "position": [
+       -4.04434,
+       1.52517,
+       0.99502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_04",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_04.usdc",
+      "position": [
+       -3.10434,
+       1.52517,
+       1.15002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_05",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_05.usdc",
+      "position": [
+       -4.02402,
+       1.51523,
+       1.15002
+      ],
+      "orientation_wxyz": [
+       0.9988963,
+       0.0007686,
+       -0.0176219,
+       0.0435325
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_06",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_06.usdc",
+      "position": [
+       -3.10434,
+       1.52517,
+       1.46002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_07",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_07.usdc",
+      "position": [
+       -3.10434,
+       1.52517,
+       1.77002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_08",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_08.usdc",
+      "position": [
+       -0.89434,
+       1.52517,
+       0.22002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_09",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_09.usdc",
+      "position": [
+       0.04566,
+       1.52517,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_10.usdc",
+      "position": [
+       -0.89434,
+       1.52517,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_11.usdc",
+      "position": [
+       0.04566,
+       1.52517,
+       0.53002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_12.usdc",
+      "position": [
+       3.19566,
+       1.52517,
+       1.46002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_13",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_13.usdc",
+      "position": [
+       -0.89434,
+       1.52517,
+       0.84002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_14",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_14.usdc",
+      "position": [
+       0.04566,
+       1.52517,
+       0.99502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_15",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_15.usdc",
+      "position": [
+       -0.89434,
+       1.52517,
+       0.99502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_16",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_16.usdc",
+      "position": [
+       3.19566,
+       1.52517,
+       0.22002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_17",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_17.usdc",
+      "position": [
+       3.19566,
+       1.52517,
+       0.68502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_18",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_18.usdc",
+      "position": [
+       3.19566,
+       1.52517,
+       0.99502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_19",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_19.usdc",
+      "position": [
+       2.27598,
+       1.51523,
+       0.99502
+      ],
+      "orientation_wxyz": [
+       0.9988963,
+       0.0007686,
+       -0.0176219,
+       0.0435325
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_20",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_20.usdc",
+      "position": [
+       2.25566,
+       1.52517,
+       1.15002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_21",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_21.usdc",
+      "position": [
+       0.06598,
+       1.51523,
+       0.84002
+      ],
+      "orientation_wxyz": [
+       0.9988963,
+       0.0007686,
+       -0.0176219,
+       0.0435325
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_22",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_22.usdc",
+      "position": [
+       3.19566,
+       1.52517,
+       1.61502
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_23",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_23.usdc",
+      "position": [
+       3.19566,
+       1.52517,
+       1.77002
+      ],
+      "orientation_wxyz": [
+       0.9998444,
+       -2.1e-06,
+       -0.0176388,
+       1.4e-06
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_24",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_24.usdc",
+      "position": [
+       -4.04434,
+       -1.52517,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_25",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_25.usdc",
+      "position": [
+       -3.10434,
+       -1.52517,
+       0.53002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_26",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_26.usdc",
+      "position": [
+       -4.04434,
+       -1.52517,
+       0.68502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_27",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_27.usdc",
+      "position": [
+       -3.08402,
+       -1.51523,
+       0.68502
+      ],
+      "orientation_wxyz": [
+       0.0007686,
+       0.9988963,
+       -0.0435325,
+       0.0176219
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_28",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_28.usdc",
+      "position": [
+       -4.04434,
+       -1.52517,
+       0.84002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_29",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_29.usdc",
+      "position": [
+       -4.04434,
+       -1.52517,
+       0.99502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_30",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_30.usdc",
+      "position": [
+       -4.04434,
+       -1.52517,
+       1.15002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_31",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_31.usdc",
+      "position": [
+       -3.10434,
+       -1.52517,
+       1.15002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_32",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_32.usdc",
+      "position": [
+       -0.89434,
+       -1.52517,
+       0.22002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_33",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_33.usdc",
+      "position": [
+       -0.89434,
+       -1.52517,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_34",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_34.usdc",
+      "position": [
+       0.04566,
+       -1.52517,
+       0.53002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_35",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_35.usdc",
+      "position": [
+       0.04566,
+       -1.52517,
+       0.84002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_36",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_36.usdc",
+      "position": [
+       0.04566,
+       -1.52517,
+       1.46002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_37",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_37.usdc",
+      "position": [
+       0.04566,
+       -1.52517,
+       1.61502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_38",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_38.usdc",
+      "position": [
+       -0.87402,
+       -1.51523,
+       1.77002
+      ],
+      "orientation_wxyz": [
+       0.0007686,
+       0.9988963,
+       -0.0435325,
+       0.0176219
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_39",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_39.usdc",
+      "position": [
+       0.04566,
+       -1.52517,
+       1.77002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_40",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_40.usdc",
+      "position": [
+       2.25566,
+       -1.52517,
+       0.22002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_41",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_41.usdc",
+      "position": [
+       3.19566,
+       -1.52517,
+       0.22002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_42",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_42.usdc",
+      "position": [
+       2.27598,
+       -1.51523,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       0.0007686,
+       0.9988963,
+       -0.0435325,
+       0.0176219
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_43",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_43.usdc",
+      "position": [
+       3.19566,
+       -1.52517,
+       0.37502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_44",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_44.usdc",
+      "position": [
+       2.25566,
+       -1.52517,
+       0.53002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_45",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_45.usdc",
+      "position": [
+       3.19566,
+       -1.52517,
+       0.68502
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_46",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_46.usdc",
+      "position": [
+       3.19566,
+       -1.52517,
+       0.84002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "trim_47",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/trim_47.usdc",
+      "position": [
+       2.25566,
+       -1.52517,
+       1.15002
+      ],
+      "orientation_wxyz": [
+       2.1e-06,
+       -0.9998444,
+       1.4e-06,
+       -0.0176388
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_1_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.97299,
+       2.05358,
+       1.85
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_1_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.98338,
+       2.05958,
+       1.85
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_1_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.85
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_2_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.725
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_2_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.98338,
+       2.05958,
+       1.725
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_2_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.99377,
+       2.06558,
+       1.725
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_3_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.6
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_3_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.98338,
+       2.05958,
+       1.6
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_3_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.99377,
+       2.06558,
+       1.6
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_4_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.97299,
+       2.05358,
+       1.475
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_4_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.475
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_4_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.99377,
+       2.06558,
+       1.475
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_5_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.97299,
+       2.05358,
+       1.35
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_5_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.98338,
+       2.05958,
+       1.35
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_5_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.35
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_6_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.225
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_6_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.98338,
+       2.05958,
+       1.225
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_6_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.99377,
+       2.06558,
+       1.225
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_7_chr",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_CHR.usdc",
+      "position": [
+       5.95654,
+       2.04408,
+       1.1
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_7_gry",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_GRY.usdc",
+      "position": [
+       5.98338,
+       2.05958,
+       1.1
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     },
+     {
+      "name": "tile_7_bge",
+      "type": "usd",
+      "usd_path": "${packages.archive.auto-parts-sequencing-scene}/tile_BGE.usdc",
+      "position": [
+       5.99377,
+       2.06558,
+       1.1
+      ],
+      "orientation_wxyz": [
+       0.9659258,
+       0.0,
+       0.0,
+       0.258819
+      ],
+      "world_state": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "view-cell",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 9200.0,
+     "y": -5900.0,
+     "z": 4300.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -1.2,
+     0.8,
+     0.4
+    ],
+    "fov_deg": 78,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-aisle",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -4900.0,
+     "y": -200.0,
+     "z": 2200.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     4.0,
+     0,
+     0.8
+    ],
+    "fov_deg": 74,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-dollies",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 3300.0,
+     "y": 300.0,
+     "z": 1750.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     6.0,
+     0.55,
+     1.2
+    ],
+    "fov_deg": 80,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-rack",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 1550.0,
+     "y": -350.0,
+     "z": 1950.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     3.2,
+     1.6,
+     1.05
+    ],
+    "fov_deg": 62,
+    "width": 1280,
+    "height": 720
+   }
+  },
+  {
+   "name": "view-shelf",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -3700.0,
+     "y": 700.0,
+     "z": 1700.0
+    }
+   },
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -5.9,
+     0,
+     0.85
+    ],
+    "fov_deg": 62,
+    "width": 1280,
+    "height": 720
+   }
+  }
+ ],
+ "services": [
+  {
+   "name": "sequencing",
+   "api": "rdk:service:generic",
+   "model": "YOUR_NAMESPACE:YOUR_MODULE:sequencing",
+   "attributes": {
+    "world": "sim-world",
+    "stray_seed": 1,
+    "order_seed": 1
+   }
+  }
+ ]
+}

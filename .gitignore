@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+.venv/
+*.pyc
+template.py
+service.py
+my-machine.json

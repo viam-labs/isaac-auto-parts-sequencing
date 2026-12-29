@@ -1,0 +1,7 @@
+numpy==2.6.0
+usd-core==26.11
+pillow==13.0.0
+segno==1.6.6
+opencv-python-headless==5.1.0.95
+pytest==9.2.0
+viam-sdk==0.86.1
